@@ -1,4 +1,4 @@
-# Typical First Time Problems
+
 ## aka wtf I'm doing
 
 * Welp, Gradle doesn't even want to build the project
