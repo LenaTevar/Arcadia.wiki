@@ -20,3 +20,10 @@ Try using lower case in the title "en_us.lang".
 Check that item.YOURSTUFF.name=stuff is actually an item and not a block or whatever. 
 Check that is no blank spaces between item.NOBLANKSPACESHERE.name=But is ok here
 
+* My recipe is not working!
+
+Try this: 
+  * The Json is not correct. Try one of the thousand spellcheckers for json online.
+  * The folder is not named correctly. Remember, lower cases and shit.
+  * When you find your ideal json, save a template. 
+
