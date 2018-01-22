@@ -37,4 +37,6 @@ En tu clase Block, crea un objeto static final ``IProperty<>`` para cada propied
 
 OBserva que eres libre de hacer tus propias implementaciones de ``IProperty<>``, pero como hacerlo no entra parte de este tutorial. Además, fijate que puedes compartir el mismo objeto ``IProperty<>`` por diferentes bloques si lo deseas. Vainilla, generalmente, los tiene separados para cada bloque, pero eso son preferencias personales. 
 
+``Nota: Si tu mod tiene una API o va a interactuar con otros mods, es muy recomendable que pongas tus IProperty (Y cualquier clase que sea usada como valor) en tu API. De esta manera la gente puede usar las propiedades y valores de tus bloques en el mundo, en vez de tener que sufrir con numeros arbitrarios, como solía pasar.  ``
 
+Después de que hayas creado tus objetos ``IProperty<>``, haz override ``createBlockState`` en tus clases Block. En ese metodo, simplemente escribe ``return new BlockState()``. 
